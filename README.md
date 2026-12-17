@@ -7,6 +7,20 @@ Python + Qt Widgets（PySide6），数据库连接、SQL 和结果均在本机�
 项目从本机 Navicat Premium 的功能资源调查开始，以独立实现逐步覆盖完整的
 数据库管理工作流。
 
+## 下载
+
+按系统和处理器下载最新可用版本（含预发布版）。
+
+| 系统 | x64 / Intel | ARM64 / Apple 芯片 |
+| --- | --- | --- |
+| Windows | [下载 EXE](https://vibecodingworks.github.io/.github/?latest=opennavicat/windows-x64) | [下载 EXE](https://vibecodingworks.github.io/.github/?latest=opennavicat/windows-arm64) |
+| macOS | [下载 DMG](https://vibecodingworks.github.io/.github/?latest=opennavicat/macos-x64) | [下载 DMG](https://vibecodingworks.github.io/.github/?latest=opennavicat/macos-arm64) |
+| Linux（Debian/Ubuntu） | [下载 DEB](https://vibecodingworks.github.io/.github/?latest=opennavicat/linux-x64) | [下载 DEB](https://vibecodingworks.github.io/.github/?latest=opennavicat/linux-arm64) |
+
+[SHA256SUMS](https://vibecodingworks.github.io/.github/?latest=opennavicat/checksums) · [构建与安装验证清单](https://vibecodingworks.github.io/.github/?latest=opennavicat/build-manifests) · [所有版本](https://github.com/vibecodingworks/opennavicat/releases)
+
+## 开发进度
+
 当前源码为 **0.14.0 开发候选**，已接入 SQLite 加密连接、高级设置和后台独占创建；
 六目标新版本资格与发布仍待完成，见 [本轮验证与限制](docs/validation-0.14.md)。
 
@@ -21,8 +35,7 @@ Python + Qt Widgets（PySide6），数据库连接、SQL 和结果均在本机�
 最后查看 Oracle 连接的常规、高级和数据库页，以及空选连接类型网格；主栏、数据库标志和动作图标使用新的独立绘制。
 连接名、客户、邮箱、日期、订单、商品、BSON、SQL 和图像均由隔离演示工作区生成，
 不读取本机真实连接或业务数据库。单段 GIF 对应 **0.14.0 开发候选** 的实际 Qt 界面，
-38 个阶段、521 帧、约87 秒；
-最新公开安装器为 **v0.13.2（预发布）**；
+38 个阶段、521 帧，约 87 秒。公开安装包的功能可能与演示有差异。
 SQLite 结构和 MongoDB 索引部分展示预览，集合选项、存储与排序规则实际保存并独立核验服务器配置后重新打开；
 聚合管线的阶段模板、选项、分阶段预览、脚本、Explain 和最终结果均由隔离 MongoDB 实际执行或返回。
 批处理使用两个独立会话真实执行，历史实际落盘，独立客户端确认源文档的精确 BSON 与集合 UUID 未变。
@@ -44,7 +57,7 @@ SQLite Test 使用真实后台会话，生成文件的两行数据和摘要保�
 **v0.10.0** 加入普通/时间序列集合、普通视图、验证器和管理工具，并按原版 18.0.5 实测重排普通集合七页、
 接通存储引擎与索引默认配置。JSON Schema 属性/根模式与独立 Query 验证器支持 22 种 BSON 类型及 Multiple，
 并保留未知规则、原始类型与顺序。正式 tag 流水线完成六个原生目标的测试、安装、运行、卸载及真实数据库安全门禁，
-随后公开发布 [OpenNavicat v0.10.0](https://github.com/shubolab/opennavicat/releases/tag/v0.10.0)。
+随后公开发布 [OpenNavicat v0.10.0](https://github.com/vibecodingworks/opennavicat/releases/tag/v0.10.0)。
 八个公开资产已匿名下载，并分别核对 GitHub 大小/digest 与 `SHA256SUMS`。
 **v0.11.0** 已发布，加入聚合管线批处理引用、独立会话串行执行、错误继续/跳过和持久历史，
 并修复管线脚本 BSON/参数、预览、连接树入口、正执行时限和启动取消。正式流水线8/8成功，
@@ -68,7 +81,7 @@ Batch 边界状态和两处后台任务信号生命周期修复。正式流水�
 [0.10 验证记录](docs/validation-0.10.md)、[集合存储页记录](docs/mongodb-collection-storage.md)和
 [验证器 UI 记录](docs/mongodb-validator-ui.md)。
 
-最新可用里程碑为 **v0.13.2（预发布）**，提供三个操作系统、两种架构的六份安装包。
+**v0.13.2（预发布）** 提供三个操作系统、两种架构的六份安装包。
 现有 **SQLite、PostgreSQL、MySQL、MariaDB、SQL Server、Redis、MongoDB** 七种核心驱动，
 使用隔离数据库进行了真实协议、读写及界面集成验证。新增 Oracle 目前限定为 Basic 连接、
 元数据和有界只读浏览；Query、事务、写入、设计器、Data Pump 及其余认证/安全设置仍在实现与验收。
@@ -78,18 +91,10 @@ Windows 连接候选发现、SQLite 独立索引/触发器设计和 macOS 历史
 完整 Navicat Premium 能力和 1:1 界面仍在持续实现中，
 详细范围见 [功能路线图](docs/roadmap.md) 和 [0.13.2 验证记录](docs/validation-0.13.2.md)。
 
-| 安装包 | amd64 / Intel、x64 | arm64 / Apple Silicon、Windows ARM |
-| --- | --- | --- |
-| macOS | [DMG](https://github.com/shubolab/opennavicat/releases/download/v0.13.2/OpenNavicat-0.13.2-macos-amd64.dmg) | [DMG](https://github.com/shubolab/opennavicat/releases/download/v0.13.2/OpenNavicat-0.13.2-macos-arm64.dmg) |
-| Windows | [Setup EXE](https://github.com/shubolab/opennavicat/releases/download/v0.13.2/OpenNavicat-0.13.2-windows-amd64-setup.exe) | [Setup EXE](https://github.com/shubolab/opennavicat/releases/download/v0.13.2/OpenNavicat-0.13.2-windows-arm64-setup.exe) |
-| Linux（Debian/Ubuntu） | [DEB](https://github.com/shubolab/opennavicat/releases/download/v0.13.2/OpenNavicat-0.13.2-linux-amd64.deb) | [DEB](https://github.com/shubolab/opennavicat/releases/download/v0.13.2/OpenNavicat-0.13.2-linux-arm64.deb) |
-
-[SHA256SUMS](https://github.com/shubolab/opennavicat/releases/download/v0.13.2/SHA256SUMS)
-和 [构建与安装验证清单](https://github.com/shubolab/opennavicat/releases/download/v0.13.2/build-manifests.json)
-随版本发布。当前安装包没有发布者签名或 Apple 公证；Windows ARM64 安装引导器使用 x86，
+该版安装包没有发布者签名或 Apple 公证。Windows ARM64 安装引导器使用 x86，
 安装后的应用、Python、Qt 及原生库为 ARM64。实际系统验证范围和功能边界见
 [0.13.2 验证记录](docs/validation-0.13.2.md)。正式 `v0.13.2` 源码为 `12be93d83116956beab1982c9a02bc3dedb19e77`，
-[tag run43558286471](https://github.com/shubolab/opennavicat/actions/runs/43558286471) 为 10/10 job 成功；
+[tag run43558286471](https://github.com/vibecodingworks/opennavicat/actions/runs/43558286471) 为 10/10 job 成功；
 六个原生 CI 目标均实际完成测试、打包、安装、启动和卸载，两个 Linux 架构另有独立 Oracle 14/3 项专项。
 八个公开资产（六安装器、校验和及合并清单）已匿名下载，大小与摘要逐项匹配 GitHub、正式 CI 和清单，
 未复用 main 预检安装器。2026-11-14 04:59:53 UTC 发布为预发布；12 份 frozen/installed 回执实际 QPA
